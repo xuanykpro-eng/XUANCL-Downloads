@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "updatedAt": "2026-11-03T12:35:41.1191398\u002B00:00",
+  "updatedAt": "2026-12-27T12:37:45.1016965\u002B00:00",
   "announcement": null,
   "announcements": [],
   "release": {
-    "version": "1.0.8",
-    "publishedAt": "2026-11-03T12:35:41.1097878\u002B00:00",
-    "body": "\u4FEE\u590D\u5F00\u5173\u4EFB\u52A1\u680F\u95EE\u9898",
-    "assetUrl": "https://github.com/xuanykpro-eng/XUANCL-Downloads/releases/download/v1.0.8/XUANCL-1.0.8.exe",
-    "assetSize": 88920261,
-    "assetName": "XUANCL-1.0.8.exe",
+    "version": "1.1.0",
+    "publishedAt": "2026-12-27T12:37:45.0997738\u002B00:00",
+    "body": "\u4FEE\u590D\u62AB\u98CE\u663E\u793A\u4E0E\u5207\u6362\uFF0C\u589E\u52A0\u4E86\u62AB\u98CE\u5237\u65B0\u6309\u952E",
+    "assetUrl": "https://github.com/xuanykpro-eng/XUANCL-Downloads/releases/download/v1.1.0/XUANCL-1.1.0.exe",
+    "assetSize": 88929598,
+    "assetName": "XUANCL-1.1.0.exe",
     "mandatory": true,
-    "minimumVersion": "1.0.8",
-    "sha256": "40fa5cacf891f92a954789a641ec475691dc60d2bdd45528845a5400bd31bf64"
+    "minimumVersion": "1.1.0",
+    "sha256": "c1df8326b9ab2cc171a5bb368eece907b60e26b04b7bb72a8f81c9e8b34595b8"
   }
 }
