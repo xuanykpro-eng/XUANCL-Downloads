@@ -1,8 +1,24 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-27T12:43:39.4525317\u002B00:00",
-  "announcement": null,
-  "announcements": [],
+  "updatedAt": "2026-12-27T12:45:03.2845560\u002B00:00",
+  "announcement": {
+    "id": "841bf4b38305437c8a170d09e93268e7",
+    "title": "\u6682\u65F6\u505C\u6B62\u66F4\u65B0",
+    "content": "\u56E0\u4E3A\u591A\u91CD\u538B\u529B\u4E0E\u5176\u4ED6\u9879\u76EE\u7E41\u5FD9\uFF0C\u6682\u65F6\u505C\u6B62\u66F4\u65B0\uFF0C\u4F46\u662F\u5F53\u524D\u7248\u672C\u5DF2\u7ECF\u5F88\u5B8C\u5584\u4E86\uFF0C\u53EF\u4EE5\u7EE7\u7EED\u7528\uFF0C\u5144\u5F1F\u4EEC\u7B49\u6211\u56DE\u5F52\u5427\u3002",
+    "level": "important",
+    "publishedAt": "2026-12-27T12:45:03.2844402\u002B00:00",
+    "active": true
+  },
+  "announcements": [
+    {
+      "id": "841bf4b38305437c8a170d09e93268e7",
+      "title": "\u6682\u65F6\u505C\u6B62\u66F4\u65B0",
+      "content": "\u56E0\u4E3A\u591A\u91CD\u538B\u529B\u4E0E\u5176\u4ED6\u9879\u76EE\u7E41\u5FD9\uFF0C\u6682\u65F6\u505C\u6B62\u66F4\u65B0\uFF0C\u4F46\u662F\u5F53\u524D\u7248\u672C\u5DF2\u7ECF\u5F88\u5B8C\u5584\u4E86\uFF0C\u53EF\u4EE5\u7EE7\u7EED\u7528\uFF0C\u5144\u5F1F\u4EEC\u7B49\u6211\u56DE\u5F52\u5427\u3002",
+      "level": "important",
+      "publishedAt": "2026-12-27T12:45:03.2844402\u002B00:00",
+      "active": true
+    }
+  ],
   "release": {
     "version": "1.1.0",
     "publishedAt": "2026-12-27T12:37:45.0997738\u002B00:00",
